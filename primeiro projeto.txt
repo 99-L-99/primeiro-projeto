@@ -1,0 +1,8 @@
+inicio
+nota1 leia "digite a primeira nota"
+nota2 leia "digite a segunda nota"
+media (nota1 + nota2) / 2
+escreva "a media é:", media
+se (media >= 7) escreva "parabens, friend, você passou."
+senão escreva "vacilou, reprovou"
+fim
